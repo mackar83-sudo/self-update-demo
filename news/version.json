@@ -4,9 +4,9 @@
   "version_code": 11,
   "version_name": "2.4",
   "apk_url": "https://github.com/mackar83-sudo/self-update-demo/releases/download/news-v2.4/Ragasmart-News-2.4.apk",
-  "sha256": "0e991cd608a52e5c1c780e14e419b7fce71f34b91cd658de55abb985fb5bc553",
+  "sha256": "21c4d2e375bf304303d75249e11f10efb13751e3045ba691b1f8e96f2dad8453",
   "size_bytes": 3330596,
   "min_sdk": 24,
-  "notes": "A photo-real HD Earth on the EARTH tab: Solar System Scope 8K maps reduced to 4096x2048 (day colour, city lights, clouds) with a 2048 relief map and ocean shine mask, plus a blue air glow. Pinch zoom now stops at 1.6x so the map stays sharp at the closest view.",
-  "published_at": "2026-12-19T20:05:28Z"
+  "notes": "A photo-real HD Earth on the EARTH tab: Solar System Scope 8K maps reduced to 4096x2048 (day colour, city lights, clouds) with a 2048 relief map and ocean shine mask, plus a blue air glow. Pinch zoom now stops at 1.6x so the map stays sharp at the closest view. Update checks always fetch the newest version file.",
+  "published_at": "2026-12-19T20:08:27Z"
 }
