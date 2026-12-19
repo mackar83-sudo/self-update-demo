@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "app": "Brandon's UFO Kebab",
+  "version_code": 5,
+  "version_name": "1.3",
+  "apk_url": "https://github.com/mackar83-sudo/self-update-demo/releases/download/ufo-v1.3/Brandons-UFO-Kebab-v5.apk",
+  "sha256": "01eb05f134c89aa9f5219b38d78c9c5695af45a04d2b0ef35b15c90d736b30cd",
+  "size_bytes": 137522661,
+  "min_sdk": 24,
+  "notes": "In-app self-updater: tap CHECK FOR UPDATES on the title screen to find a new build, download it over WiFi or 5G, verify its SHA-256 and open the Android installer. Keeps the new safe house TV, couch, bed and front doors.",
+  "published_at": "2026-12-19T17:39:16Z"
+}
