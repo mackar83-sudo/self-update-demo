@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "app": "Ragasmart News",
+  "version_code": 8,
+  "version_name": "2.1",
+  "apk_url": "https://github.com/mackar83-sudo/self-update-demo/releases/download/news-v2.1/Ragasmart-News-2.1.apk",
+  "sha256": "6b4601984382b08807e548a04354ac4b5dacc5680fb01c345e974473feb1f6f6",
+  "size_bytes": 168484,
+  "min_sdk": 24,
+  "notes": "Adds an in-app updater. Settings now has CHECK FOR UPDATES, and the app checks on launch too. When a newer build is published it shows the version, size and notes. Tap DOWNLOAD AND INSTALL: the app downloads the APK, checks its SHA-256, then opens Android's installer for you to confirm.",
+  "published_at": "2026-12-19T17:29:24Z"
+}
