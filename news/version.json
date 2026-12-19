@@ -4,9 +4,9 @@
   "version_code": 11,
   "version_name": "2.4",
   "apk_url": "https://github.com/mackar83-sudo/self-update-demo/releases/download/news-v2.4/Ragasmart-News-2.4.apk",
-  "sha256": "0b377538d5383bb5481900a6ac586fea83005474c7b53159b2157a4c08bddf19",
-  "size_bytes": 913956,
+  "sha256": "0e991cd608a52e5c1c780e14e419b7fce71f34b91cd658de55abb985fb5bc553",
+  "size_bytes": 3330596,
   "min_sdk": 24,
-  "notes": "A photo-real HD Earth on the EARTH tab: NASA Blue Marble day map at 2048x1024, city lights on the night side, drifting clouds, land relief, ocean sun glint and a blue air glow, drawn on a smoother sphere.",
-  "published_at": "2026-12-19T19:55:04Z"
+  "notes": "A photo-real HD Earth on the EARTH tab: Solar System Scope 8K maps reduced to 4096x2048 (day colour, city lights, clouds) with a 2048 relief map and ocean shine mask, plus a blue air glow. Pinch zoom now stops at 1.6x so the map stays sharp at the closest view.",
+  "published_at": "2026-12-19T20:05:28Z"
 }
