@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": "Ragasmart News",
-  "version_code": 10,
-  "version_name": "2.3",
-  "apk_url": "https://github.com/mackar83-sudo/self-update-demo/releases/download/news-v2.3/Ragasmart-News-2.3.apk",
-  "sha256": "81eca2f780921c9d12c6a20f92e871c1a1f10bf5b709ae510c76639972f8fd18",
-  "size_bytes": 168484,
+  "version_code": 11,
+  "version_name": "2.4",
+  "apk_url": "https://github.com/mackar83-sudo/self-update-demo/releases/download/news-v2.4/Ragasmart-News-2.4.apk",
+  "sha256": "0b377538d5383bb5481900a6ac586fea83005474c7b53159b2157a4c08bddf19",
+  "size_bytes": 913956,
   "min_sdk": 24,
-  "notes": "A professional editorial look across the whole app: serif masthead and headlines, underline section tabs, one quiet toolbar for Watch, Saved, Settings and refresh, hairline section rules, sheet grabbers, refined story and saved views, a warm paper light theme and a deeper dark theme, with green status and gold star colours.",
-  "published_at": "2026-12-19T19:00:02Z"
+  "notes": "A photo-real HD Earth on the EARTH tab: NASA Blue Marble day map at 2048x1024, city lights on the night side, drifting clouds, land relief, ocean sun glint and a blue air glow, drawn on a smoother sphere.",
+  "published_at": "2026-12-19T19:55:04Z"
 }
