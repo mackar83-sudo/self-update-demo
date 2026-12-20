@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": "Ragasmart News",
-  "version_code": 11,
-  "version_name": "2.4",
-  "apk_url": "https://github.com/mackar83-sudo/self-update-demo/releases/download/news-v2.4/Ragasmart-News-2.4.apk",
-  "sha256": "21c4d2e375bf304303d75249e11f10efb13751e3045ba691b1f8e96f2dad8453",
+  "version_code": 12,
+  "version_name": "2.5",
+  "apk_url": "https://github.com/mackar83-sudo/self-update-demo/releases/download/news-v2.5/Ragasmart-News-2.5.apk",
+  "sha256": "b7514439983539226d16543570022b074d918acb8326ccc4e3c68612f47ff25c",
   "size_bytes": 3330596,
   "min_sdk": 24,
-  "notes": "A photo-real HD Earth on the EARTH tab: Solar System Scope 8K maps reduced to 4096x2048 (day colour, city lights, clouds) with a 2048 relief map and ocean shine mask, plus a blue air glow. Pinch zoom now stops at 1.6x so the map stays sharp at the closest view. Update checks always fetch the newest version file.",
-  "published_at": "2026-12-19T20:08:27Z"
+  "notes": "Globe names now stay locked to their markers as the Earth turns. Labels use dark glass chips, avoid other markers, fade at the edge, and stay readable while you drag or pinch. The EARTH tab adds a starfield, a top fade behind the hint, and returns at once after you switch apps. Pinch zoom stays at 1.6x for a sharp map.",
+  "published_at": "2026-12-20T09:25:52Z"
 }
