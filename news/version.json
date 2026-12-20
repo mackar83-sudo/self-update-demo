@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": "Ragasmart News",
-  "version_code": 13,
-  "version_name": "2.6",
-  "apk_url": "https://github.com/mackar83-sudo/self-update-demo/releases/download/news-v2.6/Ragasmart-News-2.6.apk",
-  "sha256": "8a252a8805ae28e9cbabd777ce0b7d9a1c134e8b3b0bd9f377381f6e493ae33a",
-  "size_bytes": 3330596,
+  "version_code": 14,
+  "version_name": "2.7",
+  "apk_url": "https://github.com/mackar83-sudo/self-update-demo/releases/download/news-v2.7/Ragasmart-News-2.7.apk",
+  "sha256": "118d6a2d0548888652f4c8cf2816b459a046dfedacb4fc41756d9e6421a29a0f",
+  "size_bytes": 3342884,
   "min_sdk": 24,
-  "notes": "Globe labels now stay on their markers while the Earth drifts. The label loop no longer goes to sleep during slow drift. It still rests when the globe is still, a conflict card is open, or the app is in the background.",
-  "published_at": "2026-12-20T10:24:38Z"
+  "notes": "Live planes and live boats are now on the EARTH globe. Planes come from the OpenSky Network and boats from Open Waters AIS, both free and open. Each icon turns with its course. Two glass chips above the globe show how many are in flight and at sea, the globe footer gives the data credit, and the hints and header are cleaner. Traffic updates while the EARTH tab is open and keeps its last data if the network drops.",
+  "published_at": "2026-12-20T18:52:54Z"
 }
