@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": "Ragasmart News",
-  "version_code": 14,
-  "version_name": "2.7",
-  "apk_url": "https://github.com/mackar83-sudo/self-update-demo/releases/download/news-v2.7/Ragasmart-News-2.7.apk",
-  "sha256": "118d6a2d0548888652f4c8cf2816b459a046dfedacb4fc41756d9e6421a29a0f",
-  "size_bytes": 3342884,
+  "version_code": 15,
+  "version_name": "2.8",
+  "apk_url": "https://github.com/mackar83-sudo/self-update-demo/releases/download/news-v2.8/Ragasmart-News-2.8.apk",
+  "sha256": "cfde40da128d8c1dad81022aa1ebaf49670803a9b29596f349fd29e28c21bdcb",
+  "size_bytes": 3346980,
   "min_sdk": 24,
-  "notes": "Live planes and live boats are now on the EARTH globe. Planes come from the OpenSky Network and boats from Open Waters AIS, both free and open. Each icon turns with its course. Two glass chips above the globe show how many are in flight and at sea, the globe footer gives the data credit, and the hints and header are cleaner. Traffic updates while the EARTH tab is open and keeps its last data if the network drops.",
-  "published_at": "2026-12-20T18:52:54Z"
+  "notes": "Live planes and boats no longer flash on the EARTH globe while it turns: each snapshot keeps one fixed set of icons, and icons near the edge fade in and out smoothly. Tap a plane icon to open a flight card with its callsign, height, speed, heading and country, and where it is going (origin and destination airport, with the airline when the free adsbdb lookup has the route). The globe holds still while the card is open; tap empty space to close it.",
+  "published_at": "2026-12-20T19:23:33Z"
 }
