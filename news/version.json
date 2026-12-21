@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": "Ragasmart News",
-  "version_code": 16,
-  "version_name": "2.9",
-  "apk_url": "https://github.com/mackar83-sudo/self-update-demo/releases/download/news-v2.9/Ragasmart-News-2.9.apk",
-  "sha256": "4f7f885b6f514c118e7877a31e6b8adda2fe606ac65c64f408b77af222c9b3ac",
-  "size_bytes": 5927460,
+  "version_code": 17,
+  "version_name": "3.0",
+  "apk_url": "https://github.com/mackar83-sudo/self-update-demo/releases/download/news-v3.0/Ragasmart-News-3.0.apk",
+  "sha256": "23f28368e2fa13d54a97819f4061683a01ea8875e8b094052f465de421447c32",
+  "size_bytes": 5940077,
   "min_sdk": 24,
-  "notes": "The EARTH globe now stays HD at zoom: day and night maps use the full 8K imagery, zoom reaches 2.5x, pinch keeps the ground under your fingers fixed, and double-tap eases in and out. The ocean moves when you zoom in (swell, travelling sun glint, shore foam, whitecaps). Real weather on the globe: daily true-colour satellite clouds from NASA NOAA-20 take over from the drawn clouds on the day side, refreshed every 30 minutes while EARTH is open. Tap a conflict to see its current weather (temperature, rain, wind) from Open-Meteo on the card.",
-  "published_at": "2026-12-21T05:15:56Z"
+  "notes": "Version 3.0 is a polish release. Plain http is off. The wire pill now shows LIVE, STALE or OFFLINE. New weather units (metric or imperial), a switch for satellite clouds to save data, and an update channel choice (Stable or Beta). The globe draws at 30 fps and uses 4K maps on low-memory phones. Settings has REPORT A PROBLEM and PRIVACY & SOURCES, and a crash report is kept on the phone only. The battery pop-up at launch is gone. New launcher icon, Android 12+ start screen, larger system text support and screen-reader labels.",
+  "published_at": "2026-12-21T06:08:56Z"
 }
