@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": "Ragasmart News",
-  "version_code": 15,
-  "version_name": "2.8",
-  "apk_url": "https://github.com/mackar83-sudo/self-update-demo/releases/download/news-v2.8/Ragasmart-News-2.8.apk",
-  "sha256": "cfde40da128d8c1dad81022aa1ebaf49670803a9b29596f349fd29e28c21bdcb",
-  "size_bytes": 3346980,
+  "version_code": 16,
+  "version_name": "2.9",
+  "apk_url": "https://github.com/mackar83-sudo/self-update-demo/releases/download/news-v2.9/Ragasmart-News-2.9.apk",
+  "sha256": "4f7f885b6f514c118e7877a31e6b8adda2fe606ac65c64f408b77af222c9b3ac",
+  "size_bytes": 5927460,
   "min_sdk": 24,
-  "notes": "Live planes and boats no longer flash on the EARTH globe while it turns: each snapshot keeps one fixed set of icons, and icons near the edge fade in and out smoothly. Tap a plane icon to open a flight card with its callsign, height, speed, heading and country, and where it is going (origin and destination airport, with the airline when the free adsbdb lookup has the route). The globe holds still while the card is open; tap empty space to close it.",
-  "published_at": "2026-12-20T19:23:33Z"
+  "notes": "The EARTH globe now stays HD at zoom: day and night maps use the full 8K imagery, zoom reaches 2.5x, pinch keeps the ground under your fingers fixed, and double-tap eases in and out. The ocean moves when you zoom in (swell, travelling sun glint, shore foam, whitecaps). Real weather on the globe: daily true-colour satellite clouds from NASA NOAA-20 take over from the drawn clouds on the day side, refreshed every 30 minutes while EARTH is open. Tap a conflict to see its current weather (temperature, rain, wind) from Open-Meteo on the card.",
+  "published_at": "2026-12-21T05:15:56Z"
 }
