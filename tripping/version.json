@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "app": "Tripping",
+  "version_code": 1,
+  "version_name": "1.0.0",
+  "apk_url": "https://github.com/mackar83-sudo/self-update-demo/releases/download/tripping-v1.0.0/Tripping-1.0.0.apk",
+  "sha256": "00d00c66d878285da46b516859e04acd23553eed36b419930e00158b3e16eb4c",
+  "size_bytes": 11482428,
+  "min_sdk": 26,
+  "notes": "First release: seven real-place first-person scenes (New York City, Edinburgh, Leith, Los Angeles, Las Vegas, San Francisco, Norway), continuous Inception gravity shift, frame-feedback datamosh, in-app level maker with saved levels, and self-update check.",
+  "published_at": "2026-12-26T20:24:23Z"
+}
