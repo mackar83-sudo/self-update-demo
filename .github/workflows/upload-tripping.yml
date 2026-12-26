@@ -14,11 +14,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Download staged APK
-        run: curl -fL --retry 3 --retry-delay 3 -o Tripping-1.0.0.apk "https://tmpfiles.org/dl/wlApNCrSraII/tripping-1.0.0.apk"
+        run: |
+          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+          curl -fsSL -c tf.cookies -b tf.cookies -A "$UA" "https://tmpfiles.org/wlApNCrSraII/tripping-1.0.0.apk" -o page.html
+          URL=$(grep -oE 'https://tmpfiles\.org/dl/[^"]+\.apk' page.html | head -n 1)
+          test -n "$URL"
+          echo "Download URL found"
+          curl -fsSL --retry 3 --retry-delay 3 -b tf.cookies -A "$UA" -o Tripping-1.0.0.apk "$URL"
       - name: Verify APK hash
         run: echo "00d00c66d878285da46b516859e04acd23553eed36b419930e00158b3e16eb4c  Tripping-1.0.0.apk" | sha256sum -c -
       - name: Download manifest
-        run: curl -fL --retry 3 --retry-delay 3 -o version.json "https://raw.githubusercontent.com/mackar83-sudo/self-update-demo/main/tripping/version.json"
+        run: curl -fsSL --retry 3 --retry-delay 3 -o version.json "https://raw.githubusercontent.com/mackar83-sudo/self-update-demo/main/tripping/version.json"
       - name: Upload assets to release
         env:
           GH_TOKEN: ${{ github.token }}
